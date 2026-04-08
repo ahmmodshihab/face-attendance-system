@@ -1,4 +1,4 @@
-# 👁️ Face Recognition Attendance System
+# 👤 Face Recognition Attendance System
 
 Real-time face detection & recognition-based attendance system built with **YOLOv8-face**, **DeepFace**, **SQLite**, and **Streamlit**.
 
