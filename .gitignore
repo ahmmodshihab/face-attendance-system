@@ -1,0 +1,47 @@
+# ─── Environment & Secrets ────────────────────────────────────────────────────
+.env
+
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ─── Virtual Environments ─────────────────────────────────────────────────────
+venv/
+env/
+.venv/
+conda-env/
+face_attendance/
+
+# ─── Project Data (large files, auto-generated) ───────────────────────────────
+data/database.db
+data/cache/
+data/reports/
+logs/
+
+# ─── YOLOv8 Model Weights ─────────────────────────────────────────────────────
+*.pt
+*.onnx
+
+# ─── Dataset (optional — uncomment if you don't want to push photos to git) ───
+# data/dataset/
+
+# ─── DeepFace model cache (downloaded automatically) ─────────────────────────
+.deepface/
+
+# ─── OS Files ─────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── IDEs ─────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ─── Jupyter ──────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb

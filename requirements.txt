@@ -1,0 +1,30 @@
+# ─── Core Computer Vision ────────────────────────────────────────────────────
+opencv-python==4.9.0.80
+
+# YOLOv8-face detector (auto-downloads yolov8n-face.pt weights on first run)
+ultralytics==8.2.18
+
+# DeepFace for recognition + embedding extraction
+deepface==0.0.93
+
+# ─── Web Dashboard ────────────────────────────────────────────────────────────
+streamlit==1.35.0
+streamlit-webrtc==0.47.6
+plotly==5.22.0
+
+# ─── Database ─────────────────────────────────────────────────────────────────
+sqlalchemy==2.0.30
+
+# ─── Data Processing & Reports ───────────────────────────────────────────────
+pandas==2.2.2
+openpyxl==3.1.2
+
+# ─── Utilities ────────────────────────────────────────────────────────────────
+python-dotenv==1.0.1
+Pillow==10.3.0
+numpy==1.26.4
+loguru==0.7.2
+schedule==1.2.2
+
+# ─── DeepFace backend (required for Facenet512) ───────────────────────────────
+tf-keras==2.16.0
